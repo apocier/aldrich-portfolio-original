@@ -1,6 +1,6 @@
 # Aldrich Jarl Ocier — Developer Portfolio
 
-A React + Vite single-page portfolio styled with Tailwind CSS.
+A React + Vite single-page portfolio styled with Tailwind CSS, adapted from Aldrich's original HTML/CSS/JavaScript portfolio.
 
 ## Run locally
 
@@ -11,11 +11,10 @@ npm run dev
 
 ## Personalize
 
-- Replace the sample project entries in `src/data/portfolio.js` with your real project details and repository links.
-- Replace `https://github.com/apocier` in `src/components/Hero.jsx`, `src/components/Projects.jsx`, and `src/components/Contact.jsx` with your preferred GitHub profile or project URLs.
-- Update the skills, bio, and contact details as you like.
+- Update project entries, skill groups, and contact links in `src/data/portfolio.js`.
+- The existing BMO project and personal contact links are carried over from the original portfolio.
 
-The light/dark theme preference is saved in local storage. Project cards can be filtered by category, and the navigation collapses to a mobile menu on smaller screens.
+The light/dark preference uses the original site's `theme` local-storage key. Project cards can be filtered by category, and the navigation collapses to a mobile menu on smaller screens.
 
 ## Deploy to GitHub Pages
 

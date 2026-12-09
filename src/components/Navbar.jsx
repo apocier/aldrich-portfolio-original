@@ -3,8 +3,9 @@ import { Menu, Moon, Sun, X } from 'lucide-react'
 import PropTypes from 'prop-types'
 
 const links = [
-  { label: 'About', href: '#about' },
-  { label: 'Projects', href: '#projects' },
+  { label: 'Profile', href: '#about' },
+  { label: 'Skills', href: '#skills' },
+  { label: 'Work', href: '#projects' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -19,7 +20,7 @@ function Navbar({ theme, onToggleTheme }) {
           className="font-display text-sm font-extrabold tracking-[-0.06em] text-ink dark:text-white"
           onClick={() => setMenuOpen(false)}
         >
-          ALDRICH<span className="text-lime">.</span>
+          ALDRICH<span className="text-crimson dark:text-soft-pink">.</span>
         </a>
 
         <div className="hidden items-center gap-8 md:flex">

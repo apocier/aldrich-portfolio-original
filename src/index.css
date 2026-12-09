@@ -1,11 +1,11 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Fira+Code:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -25,48 +25,73 @@ a {
 }
 
 ::selection {
-  color: #141414;
-  background: #d7fa6e;
+  color: #070913;
+  background: #f4c2d7;
 }
 
 :focus-visible {
-  outline: 2px solid #d7fa6e;
+  outline: 2px solid #e63956;
   outline-offset: 4px;
 }
 
 .font-display {
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Cinzel', Georgia, serif;
 }
 
 .font-mono {
-  font-family: 'DM Mono', monospace;
+  font-family: 'Fira Code', monospace;
+}
+
+.site-shell {
+  isolation: isolate;
+}
+
+.site-shell::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  content: '';
+  background:
+    radial-gradient(ellipse at 50% 12%, rgba(192, 132, 252, 0.13), transparent 38%),
+    radial-gradient(ellipse at 8% 52%, rgba(230, 57, 86, 0.08), transparent 36%);
+}
+
+.dark .site-shell::before {
+  background:
+    radial-gradient(ellipse at 50% 12%, rgba(88, 28, 135, 0.26), transparent 44%),
+    radial-gradient(ellipse at 8% 52%, rgba(230, 57, 86, 0.11), transparent 38%);
 }
 
 .hero-grid {
-  background-image: linear-gradient(rgba(23, 23, 23, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(23, 23, 23, 0.045) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(126, 34, 96, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(126, 34, 96, 0.045) 1px, transparent 1px);
   background-size: 44px 44px;
   mask-image: linear-gradient(to bottom, black 0%, transparent 90%);
 }
 
 .dark .hero-grid {
-  background-image: linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(244, 194, 215, 0.075) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(244, 194, 215, 0.075) 1px, transparent 1px);
 }
 
 .project-art {
-  background-image: radial-gradient(circle at 20% 20%, rgba(215, 250, 110, 0.18), transparent 35%),
-    linear-gradient(135deg, #242922 0%, #171a17 100%);
+  background-image: radial-gradient(circle at 20% 20%, rgba(244, 194, 215, 0.23), transparent 35%),
+    linear-gradient(135deg, #302433 0%, #17131f 100%);
 }
 
 .project-art-violet {
-  background-image: radial-gradient(circle at 78% 20%, rgba(186, 168, 255, 0.2), transparent 38%),
-    linear-gradient(135deg, #29252f 0%, #19171c 100%);
+  background-image: radial-gradient(circle at 78% 20%, rgba(192, 132, 252, 0.24), transparent 38%),
+    linear-gradient(135deg, #292334 0%, #17131f 100%);
 }
 
 .project-art-orange {
-  background-image: radial-gradient(circle at 20% 85%, rgba(255, 162, 116, 0.18), transparent 38%),
-    linear-gradient(135deg, #302722 0%, #1c1917 100%);
+  background-image: radial-gradient(circle at 20% 85%, rgba(230, 57, 86, 0.22), transparent 38%),
+    linear-gradient(135deg, #302127 0%, #17131f 100%);
+}
+
+.dark .text-muted {
+  color: #a4a9c5;
 }
 
 @media (prefers-reduced-motion: reduce) {

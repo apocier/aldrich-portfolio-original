@@ -5,30 +5,34 @@ import Footer from './components/Footer'
 import Hero from './components/Hero'
 import Navbar from './components/Navbar'
 import Projects from './components/Projects'
+import Skills from './components/Skills'
 
 function App() {
   const [theme, setTheme] = useState(() => {
-    const savedTheme = localStorage.getItem('aldrich-portfolio-theme')
-    return savedTheme ?? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+    return localStorage.getItem('theme') === 'light' ? 'light' : 'dark'
   })
 
   useEffect(() => {
-    localStorage.setItem('aldrich-portfolio-theme', theme)
+    localStorage.setItem('theme', theme)
     document.documentElement.classList.toggle('dark', theme === 'dark')
+    document.documentElement.dataset.theme = theme
   }, [theme])
 
   const toggleTheme = () => setTheme((currentTheme) => (currentTheme === 'dark' ? 'light' : 'dark'))
 
   return (
-    <div className="min-h-screen overflow-hidden bg-paper text-ink transition-colors duration-300 dark:bg-night dark:text-white">
-      <Navbar theme={theme} onToggleTheme={toggleTheme} />
-      <main>
-        <Hero />
-        <About />
-        <Projects />
-        <Contact />
-      </main>
-      <Footer />
+    <div className="site-shell min-h-screen overflow-hidden bg-paper text-ink transition-colors duration-300 dark:bg-night dark:text-white">
+      <div className="relative z-10">
+        <Navbar theme={theme} onToggleTheme={toggleTheme} />
+        <main>
+          <Hero />
+          <About />
+          <Skills />
+          <Projects />
+          <Contact />
+        </main>
+        <Footer />
+      </div>
     </div>
   )
 }
