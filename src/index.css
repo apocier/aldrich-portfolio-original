@@ -57,6 +57,19 @@ a {
     radial-gradient(ellipse at 8% 52%, rgba(230, 57, 86, 0.08), transparent 36%);
 }
 
+.backdrop-wash {
+  background: radial-gradient(circle at 50% 30%, rgba(244, 245, 249, 0.38) 0%, rgba(226, 232, 240, 0.78) 100%);
+}
+
+.dark .backdrop-wash {
+  background: radial-gradient(
+    circle at 50% 30%,
+    rgba(88, 28, 135, 0.34) 0%,
+    rgba(15, 23, 42, 0.66) 65%,
+    rgba(5, 6, 10, 0.86) 100%
+  );
+}
+
 .dark .site-shell::before {
   background:
     radial-gradient(ellipse at 50% 12%, rgba(88, 28, 135, 0.26), transparent 44%),
