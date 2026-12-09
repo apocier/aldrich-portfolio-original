@@ -83,10 +83,8 @@ export const projects = [
     title: 'Home Lab',
     category: 'Systems',
     description:
-      'Self-managed services including local VPN tunnels, network-attached storage, Linux servers, and custom game servers.',
-    tags: ['Linux', 'Docker', 'Networking'],
-    href: 'https://github.com/apocier',
-    link: 'Explore GitHub',
+      'Self-managed services including local tunnels, network-attached storage, Linux servers, and custom game servers.',
+    tags: ['Linux', 'Docker', 'Networking', 'Cloudflare Tunnels', 'Self-hosted Services', 'Game Servers', 'WebDAV Storage Server', 'NAS', 'AWS Cloud'],
   },
 ]
 
