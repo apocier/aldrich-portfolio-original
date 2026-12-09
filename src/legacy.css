@@ -254,6 +254,28 @@ footer p {
   border-color: var(--accent-pink);
 }
 
+.luonnotar-pet {
+  position: fixed;
+  z-index: 40;
+  top: 50%;
+  left: clamp(8px, 2vw, 26px);
+  width: clamp(72px, 10vw, 126px);
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95)) drop-shadow(0 0 18px rgba(255, 255, 255, 0.72));
+  animation: luonnotar-float 4s ease-in-out infinite;
+}
+
+@keyframes luonnotar-float {
+  0%, 100% {
+    transform: translateY(-50%);
+  }
+  50% {
+    transform: translateY(calc(-50% - 12px));
+  }
+}
+
 [data-theme="light"] .floating-music-btn {
   background: rgba(255, 255, 255, 0.95);
   color: var(--accent-crimson);
@@ -921,5 +943,11 @@ footer p {
 
   .project-grid {
     grid-template-columns: 1fr;
+  }
+
+  .luonnotar-pet {
+    width: 68px;
+    left: 5px;
+    opacity: 0.9;
   }
 }

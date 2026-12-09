@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import About from './components/About'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import FloatingPet from './components/FloatingPet'
 import Hero from './components/Hero'
 import MusicToggle from './components/MusicToggle'
 import Navbar from './components/Navbar'
@@ -30,6 +31,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <FloatingPet />
       <MusicToggle />
     </div>
   )
