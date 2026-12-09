@@ -70,6 +70,22 @@ a {
   );
 }
 
+.hero-art {
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  filter: drop-shadow(0 0 35px rgba(192, 132, 252, 0.28));
+  opacity: 0.72;
+}
+
+.hero-wash {
+  background: linear-gradient(90deg, rgba(244, 245, 249, 0.72), rgba(244, 245, 249, 0.3) 55%, rgba(244, 245, 249, 0.16));
+}
+
+.dark .hero-wash {
+  background: linear-gradient(90deg, rgba(7, 9, 19, 0.72), rgba(7, 9, 19, 0.27) 55%, rgba(7, 9, 19, 0.34));
+}
+
 .dark .site-shell::before {
   background:
     radial-gradient(ellipse at 50% 12%, rgba(88, 28, 135, 0.26), transparent 44%),
@@ -101,6 +117,21 @@ a {
 .project-art-orange {
   background-image: radial-gradient(circle at 20% 85%, rgba(230, 57, 86, 0.22), transparent 38%),
     linear-gradient(135deg, #302127 0%, #17131f 100%);
+}
+
+@media (max-width: 767px) {
+  .hero-art {
+    background-position: 58% center;
+    opacity: 0.48;
+  }
+
+  .hero-wash {
+    background: linear-gradient(180deg, rgba(244, 245, 249, 0.7), rgba(244, 245, 249, 0.46) 60%, rgba(244, 245, 249, 0.28));
+  }
+
+  .dark .hero-wash {
+    background: linear-gradient(180deg, rgba(7, 9, 19, 0.74), rgba(7, 9, 19, 0.4) 60%, rgba(7, 9, 19, 0.26));
+  }
 }
 
 .dark .text-muted {

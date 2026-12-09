@@ -7,7 +7,6 @@ import MusicToggle from './components/MusicToggle'
 import Navbar from './components/Navbar'
 import Projects from './components/Projects'
 import Skills from './components/Skills'
-import columbinaBackground from './assets/columbina.jpg'
 
 function App() {
   const [theme, setTheme] = useState(() => {
@@ -26,7 +25,6 @@ function App() {
     <div className="site-shell min-h-screen overflow-hidden bg-paper text-ink transition-colors duration-300 dark:bg-night dark:text-white">
       <div className="pointer-events-none fixed inset-0 z-0" aria-hidden="true">
         <div className="backdrop-wash absolute inset-0" />
-        <div className="absolute inset-0 bg-contain bg-center bg-no-repeat opacity-[0.38]" style={{ backgroundImage: `url("${columbinaBackground}")` }} />
       </div>
       <div className="relative z-10">
         <Navbar theme={theme} onToggleTheme={toggleTheme} />

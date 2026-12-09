@@ -1,10 +1,17 @@
 import { ArrowDown, ArrowUpRight, Braces, Code2, Sparkles } from 'lucide-react'
+import columbinaBackground from '../assets/columbina.jpg'
 
 function Hero() {
   return (
-    <section id="home" className="relative mx-auto flex min-h-[760px] max-w-6xl items-center px-5 pb-20 pt-32 sm:px-8 lg:min-h-[820px]">
-      <div className="hero-grid absolute inset-x-0 top-0 -z-10 h-[680px]" />
-      <div className="grid w-full items-center gap-16 lg:grid-cols-[1.15fr_0.85fr]">
+    <section id="home" className="relative isolate mx-auto flex min-h-[760px] max-w-6xl items-center px-5 pb-20 pt-32 sm:px-8 lg:min-h-[820px]">
+      <div
+        className="hero-art absolute inset-0 z-0"
+        style={{ backgroundImage: `url("${columbinaBackground}")` }}
+        aria-hidden="true"
+      />
+      <div className="hero-wash absolute inset-0 z-[1]" aria-hidden="true" />
+      <div className="hero-grid absolute inset-x-0 top-0 z-[2] h-[680px]" aria-hidden="true" />
+      <div className="relative z-10 grid w-full items-center gap-16 lg:grid-cols-[1.15fr_0.85fr]">
         <div className="max-w-2xl">
           <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-crimson/20 bg-white/70 px-3.5 py-2 text-xs font-medium text-muted shadow-sm dark:border-soft-pink/20 dark:bg-white/5">
             <span className="h-2 w-2 rounded-full bg-crimson shadow-[0_0_12px_rgba(230,57,86,0.7)] dark:bg-soft-pink" />
