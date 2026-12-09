@@ -10,7 +10,7 @@ function About() {
         <div className="about-text">
           <div className="profile-pic-wrapper">
             <div className="profile-img-container">
-              <img src="https://webprog.aldocr.space/me.png" alt="Aldrich Jarl Ocier" className="profile-img" />
+              <img src="https://webprog.aldocr.space/me2.png" alt="Aldrich Jarl Ocier" className="profile-img" />
             </div>
             <div className="profile-intro">
               <h3>Aldrich Jarl Ocier</h3>
