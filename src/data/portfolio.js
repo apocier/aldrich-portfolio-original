@@ -101,7 +101,7 @@ export const contactItems = [
     href: 'https://maps.google.com/?q=Quezon+City+Metro+Manila',
     icon: 'location',
   },
-  { label: 'Website', value: 'www.aldocr.space', href: 'https://aldocr.space', icon: 'website' },
+  { label: 'Website', value: 'www.aldocr.space', href: 'https://www.aldocr.space', icon: 'website' },
   { label: 'Facebook', value: 'Aldrich Ocier', href: 'https://www.facebook.com/ald.jrl/', icon: 'facebook' },
 ]
 
