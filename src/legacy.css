@@ -612,6 +612,35 @@ footer p {
   color: var(--accent-crimson);
 }
 
+.skills-list-logos {
+  display: grid;
+  gap: 7px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.skill-logo-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 28px;
+}
+
+.skill-logos {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  width: 43px;
+  flex: 0 0 43px;
+}
+
+.skill-logos img {
+  display: block;
+  width: 19px;
+  height: 19px;
+  object-fit: contain;
+}
+
 .filter-group {
   display: flex;
   flex-wrap: wrap;

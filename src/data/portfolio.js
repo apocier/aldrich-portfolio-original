@@ -46,7 +46,38 @@ export const skillGroups = [
   {
     title: 'Development',
     description: 'Building functional, responsive full-stack applications and dynamic web pages.',
-    skills: ['HTML5 / CSS3', 'JavaScript', 'Python', 'MySQL Database Design', 'Cloud & Linux Deployment', 'Java'],
+    logos: [
+      {
+        name: 'HTML5 / CSS3',
+        icons: [
+          { label: 'HTML5', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg' },
+          { label: 'CSS3', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg' },
+        ],
+      },
+      {
+        name: 'JavaScript',
+        icons: [{ label: 'JavaScript', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg' }],
+      },
+      {
+        name: 'Python',
+        icons: [{ label: 'Python', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg' }],
+      },
+      {
+        name: 'MySQL Database Design',
+        icons: [{ label: 'MySQL', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg' }],
+      },
+      {
+        name: 'Cloud & Linux Deployment',
+        icons: [
+          { label: 'Cloudflare', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg' },
+          { label: 'Linux', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg' },
+        ],
+      },
+      {
+        name: 'Java',
+        icons: [{ label: 'Java', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg' }],
+      },
+    ],
   },
   {
     title: 'Tools & Infrastructure',
