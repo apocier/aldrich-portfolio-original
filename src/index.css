@@ -1,141 +1,17 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Fira+Code:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Fira+Code:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
   scroll-behavior: smooth;
-  scroll-padding-top: 6rem;
-}
-
-body {
-  min-width: 320px;
-  margin: 0;
-}
-
-button,
-a {
-  -webkit-tap-highlight-color: transparent;
-}
-
-::selection {
-  color: #070913;
-  background: #f4c2d7;
+  scroll-padding-top: 2rem;
 }
 
 :focus-visible {
-  outline: 2px solid #e63956;
-  outline-offset: 4px;
-}
-
-.font-display {
-  font-family: 'Cinzel', Georgia, serif;
-}
-
-.font-mono {
-  font-family: 'Fira Code', monospace;
-}
-
-.site-shell {
-  isolation: isolate;
-}
-
-.site-shell::before {
-  position: fixed;
-  z-index: -1;
-  inset: 0;
-  pointer-events: none;
-  content: '';
-  background:
-    radial-gradient(ellipse at 50% 12%, rgba(192, 132, 252, 0.13), transparent 38%),
-    radial-gradient(ellipse at 8% 52%, rgba(230, 57, 86, 0.08), transparent 36%);
-}
-
-.backdrop-wash {
-  background: radial-gradient(circle at 50% 30%, rgba(244, 245, 249, 0.38) 0%, rgba(226, 232, 240, 0.78) 100%);
-}
-
-.dark .backdrop-wash {
-  background: radial-gradient(
-    circle at 50% 30%,
-    rgba(88, 28, 135, 0.34) 0%,
-    rgba(15, 23, 42, 0.66) 65%,
-    rgba(5, 6, 10, 0.86) 100%
-  );
-}
-
-.hero-art {
-  background-position: center center;
-  background-repeat: no-repeat;
-  background-size: contain;
-  filter: drop-shadow(0 0 35px rgba(192, 132, 252, 0.28));
-  opacity: 0.72;
-}
-
-.hero-wash {
-  background: linear-gradient(90deg, rgba(244, 245, 249, 0.72), rgba(244, 245, 249, 0.3) 55%, rgba(244, 245, 249, 0.16));
-}
-
-.dark .hero-wash {
-  background: linear-gradient(90deg, rgba(7, 9, 19, 0.72), rgba(7, 9, 19, 0.27) 55%, rgba(7, 9, 19, 0.34));
-}
-
-.dark .site-shell::before {
-  background:
-    radial-gradient(ellipse at 50% 12%, rgba(88, 28, 135, 0.26), transparent 44%),
-    radial-gradient(ellipse at 8% 52%, rgba(230, 57, 86, 0.11), transparent 38%);
-}
-
-.hero-grid {
-  background-image: linear-gradient(rgba(126, 34, 96, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(126, 34, 96, 0.045) 1px, transparent 1px);
-  background-size: 44px 44px;
-  mask-image: linear-gradient(to bottom, black 0%, transparent 90%);
-}
-
-.dark .hero-grid {
-  background-image: linear-gradient(rgba(244, 194, 215, 0.075) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(244, 194, 215, 0.075) 1px, transparent 1px);
-}
-
-.project-art {
-  background-image: radial-gradient(circle at 20% 20%, rgba(244, 194, 215, 0.23), transparent 35%),
-    linear-gradient(135deg, #302433 0%, #17131f 100%);
-}
-
-.project-art-violet {
-  background-image: radial-gradient(circle at 78% 20%, rgba(192, 132, 252, 0.24), transparent 38%),
-    linear-gradient(135deg, #292334 0%, #17131f 100%);
-}
-
-.project-art-orange {
-  background-image: radial-gradient(circle at 20% 85%, rgba(230, 57, 86, 0.22), transparent 38%),
-    linear-gradient(135deg, #302127 0%, #17131f 100%);
-}
-
-@media (max-width: 767px) {
-  .hero-art {
-    background-position: 58% center;
-    opacity: 0.48;
-  }
-
-  .hero-wash {
-    background: linear-gradient(180deg, rgba(244, 245, 249, 0.7), rgba(244, 245, 249, 0.46) 60%, rgba(244, 245, 249, 0.28));
-  }
-
-  .dark .hero-wash {
-    background: linear-gradient(180deg, rgba(7, 9, 19, 0.74), rgba(7, 9, 19, 0.4) 60%, rgba(7, 9, 19, 0.26));
-  }
-}
-
-.dark .text-muted {
-  color: #a4a9c5;
+  outline: 2px solid #f4c2d7;
+  outline-offset: 3px;
 }
 
 @media (prefers-reduced-motion: reduce) {

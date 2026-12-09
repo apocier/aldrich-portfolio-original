@@ -1,6 +1,6 @@
-# Aldrich Jarl Ocier — Developer Portfolio
+# Aldrich | Columbina Theme Portfolio
 
-A React + Vite single-page portfolio styled with Tailwind CSS, adapted from Aldrich's original HTML/CSS/JavaScript portfolio.
+The original multi-page HTML, CSS, and JavaScript portfolio recreated as a React + Vite + Tailwind single-page application. It retains the Columbina background and soundtrack, profile, skills, projects, and contact details.
 
 ## Run locally
 
@@ -9,14 +9,7 @@ npm install
 npm run dev
 ```
 
-## Personalize
-
-- Update project entries, skill groups, and contact links in `src/data/portfolio.js`.
-- The existing BMO project and personal contact links are carried over from the original portfolio.
-
-The light/dark preference uses the original site's `theme` local-storage key. Project cards can be filtered by category, and the navigation collapses to a mobile menu on smaller screens.
-
-The original Columbina background artwork is in `src/assets/columbina.jpg`, and its soundtrack is in `src/assets/columbina.mp3`; the floating speaker button starts and pauses the soundtrack.
+Content is stored in arrays in `src/data/portfolio.js`. The theme preference uses the original site's `theme` local-storage key; projects can be filtered, the navigation collapses on mobile, and the speaker control starts or pauses the soundtrack.
 
 ## Deploy to GitHub Pages
 

@@ -1,50 +1,97 @@
-import { ArrowUpRight, HardDrive, Server } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
 
 function About() {
   return (
-    <section id="about" className="border-y border-ink/5 bg-white/55 dark:border-white/10 dark:bg-white/[0.025]">
-      <div className="mx-auto grid max-w-6xl gap-12 px-5 py-24 sm:px-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20 lg:py-32">
-        <div>
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted">01 / Profile overview</p>
-          <h2 className="mt-5 font-display text-4xl font-bold tracking-[-0.06em] sm:text-5xl">
-            From hardware
-            <br />
-            <span className="text-muted">to the cloud.</span>
-          </h2>
-        </div>
-        <div>
-          <p className="text-base leading-8 text-muted sm:text-lg">
-            I&apos;m Aldrich Jarl Ocier, a 20-year-old Information Technology student at Asia Pacific College. I like understanding
-            technology from the circuit board to the cloud interface, and learning by building, fixing, and experimenting.
-          </p>
-          <p className="mt-5 text-base leading-8 text-muted">
-            I enjoy diagnosing electronics, repairing devices, and configuring Linux systems. I also build web applications,
-            including a full-stack equipment reservation system with custom database workflows.
-          </p>
-          <div className="mt-8 grid gap-3 sm:grid-cols-2">
-            <div className="rounded-2xl border border-ink/[0.08] bg-paper p-5 dark:border-white/10 dark:bg-white/[0.035]">
-              <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-crimson/10 text-crimson dark:bg-soft-pink/10 dark:text-soft-pink">
-                <HardDrive size={20} />
-              </div>
-              <h3 className="font-display text-sm font-bold">Hands-on problem solver</h3>
-              <p className="mt-2 text-sm leading-6 text-muted">Hardware diagnostics, device repair, and practical troubleshooting.</p>
+    <section id="about" className="about-section">
+      <h2 className="section-title">
+        <span className="title-num">01.</span> Profile Overview
+      </h2>
+      <div className="about-grid">
+        <div className="about-text">
+          <div className="profile-pic-wrapper">
+            <div className="profile-img-container">
+              <img src="https://webprog.aldocr.space/me.png" alt="Aldrich Jarl Ocier" className="profile-img" />
             </div>
-            <div className="rounded-2xl border border-ink/[0.08] bg-paper p-5 dark:border-white/10 dark:bg-white/[0.035]">
-              <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-purple/15 text-purple dark:text-[#d9c1ff]">
-                <Server size={20} />
-              </div>
-              <h3 className="font-display text-sm font-bold">Home lab tinkerer</h3>
-              <p className="mt-2 text-sm leading-6 text-muted">Self-hosted services, VPN tunnels, storage, and game servers.</p>
+            <div className="profile-intro">
+              <h3>Aldrich Jarl Ocier</h3>
+              <p>BSIT Student &amp; Tech Enthusiast</p>
             </div>
           </div>
-          <a
-            href="#projects"
-            className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-ink transition hover:text-crimson dark:text-white dark:hover:text-soft-pink"
-          >
-            See selected projects <ArrowUpRight size={16} />
-          </a>
+
+          <p>
+            Hello! I&apos;m <strong>Aldrich Jarl Ocier</strong>, an IT student at Asia Pacific College with a drive for understanding
+            technology from the circuit board up to the cloud interface.
+          </p>
+          <p>
+            Whether diagnosing faulty electronics, repairing components on mobile devices, or configuring Linux servers, I thrive
+            on hands-on problem-solving. My personal <strong>Home Lab</strong> hosts self-managed services like local VPN tunnels,
+            network-attached storage, and custom game servers.
+          </p>
+          <p>
+            On the software front, I build streamlined user interfaces with modern web stack components and write full-stack
+            Python applications—such as a{' '}
+            <a href="https://bmo.aldocr.space/" target="_blank" rel="noopener noreferrer">
+              <strong>Building Management Office (BMO) Equipment Reservation System</strong>
+            </a>{' '}
+            complete with custom database schemas, multi-role permissions, and automated reservation workflows.
+          </p>
+        </div>
+
+        <div className="code-card">
+          <div className="code-header">
+            <div className="window-controls" aria-hidden="true">
+              <span className="dot red" />
+              <span className="dot yellow" />
+              <span className="dot green" />
+            </div>
+            <span className="file-name">aldrich@ubuntu: ~</span>
+          </div>
+          <div className="code-body">
+            <div className="terminal-command">
+              <span className="terminal-user">aldrich@ubuntu:~</span>
+              <span className="prompt">$</span> cat user_profile.json
+            </div>
+            <div className="code-line">
+              <span className="bracket">{'{'}</span>
+            </div>
+            <div className="code-line indent">
+              <span className="key">&quot;location&quot;</span>
+              <span className="punct">:</span> <span className="string">&quot;Quezon City, Metro Manila&quot;</span>
+              <span className="punct">,</span>
+            </div>
+            <div className="code-line indent">
+              <span className="key">&quot;year_of_birth&quot;</span>
+              <span className="punct">:</span> <span className="string">&quot;2006&quot;</span>
+              <span className="punct">,</span>
+            </div>
+            <div className="code-line indent">
+              <span className="key">&quot;education&quot;</span>
+              <span className="punct">:</span> <span className="string">&quot;BS in Information Technology&quot;</span>
+              <span className="punct">,</span>
+            </div>
+            <div className="code-line indent">
+              <span className="key">&quot;core_focus&quot;</span>
+              <span className="punct">:</span> <span className="bracket">[</span>
+              <span className="string">&quot;Systems Admin&quot;</span>
+              <span className="punct">,</span> <span className="string">&quot;Hardware Diagnostics&quot;</span>
+              <span className="punct">,</span> <span className="string">&quot;Cloud&quot;</span>
+              <span className="bracket">]</span>
+              <span className="punct">,</span>
+            </div>
+            <div className="code-line indent">
+              <span className="key">&quot;hobbies&quot;</span>
+              <span className="punct">:</span>
+              <span className="string">&quot;Gaming, music, guitar, biking, tech tinkering, and more.&quot;</span>
+            </div>
+            <div className="code-line">
+              <span className="bracket">{'}'}</span>
+            </div>
+          </div>
         </div>
       </div>
+      <a className="profile-project-link" href="#projects">
+        Explore my projects <ArrowUpRight size={16} />
+      </a>
     </section>
   )
 }
