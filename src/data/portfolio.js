@@ -44,18 +44,6 @@ export const skillGroups = [
     ],
   },
   {
-    title: 'Hardware Repair',
-    description: 'Hands-on repair and diagnostics for personal devices and gaming hardware.',
-    skills: [
-      'iPhone and Android phones',
-      'Laptop and desktop PCs',
-      'PS5 controllers',
-      'Nintendo Switch controllers and consoles',
-      'Xbox controllers',
-      'Gadget diagnostics and repair',
-    ],
-  },
-  {
     title: 'Development',
     description: 'Building functional, responsive full-stack applications and dynamic web pages.',
     logos: [
