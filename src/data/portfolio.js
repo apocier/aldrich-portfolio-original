@@ -44,6 +44,18 @@ export const skillGroups = [
     ],
   },
   {
+    title: 'Hardware Repair',
+    description: 'Hands-on repair and diagnostics for personal devices and gaming hardware.',
+    skills: [
+      'iPhone and Android phones',
+      'Laptop and desktop PCs',
+      'PS5 controllers',
+      'Nintendo Switch controllers and consoles',
+      'Xbox controllers',
+      'Gadget diagnostics and repair',
+    ],
+  },
+  {
     title: 'Development',
     description: 'Building functional, responsive full-stack applications and dynamic web pages.',
     logos: [
@@ -117,9 +129,18 @@ export const projects = [
       'Self-managed services including local tunnels, network-attached storage, Linux servers, and custom game servers.',
     tags: ['Linux', 'Docker', 'Networking', 'Cloudflare Tunnels', 'Self-hosted Services', 'Game Servers', 'WebDAV Storage Server', 'NAS', 'AWS Cloud'],
   },
+  {
+    title: 'Hardware Repair & Gadget Work',
+    category: 'Repairs',
+    description:
+      'Phone, laptop, desktop, and gaming-gadget repair work, including iPhone and Android devices, PS5 and Xbox controllers, and Nintendo Switch hardware.',
+    tags: ['iPhone', 'Android', 'PC Repair', 'Console Controllers', 'Diagnostics'],
+    href: 'https://www.facebook.com/profile.php?id=61586298466437',
+    link: 'View Repair Work on Facebook',
+  },
 ]
 
-export const projectCategories = ['All', 'Web', 'WebProg', 'Systems']
+export const projectCategories = ['All', 'Web', 'WebProg', 'Systems', 'Repairs']
 
 export const contactItems = [
   { label: 'Email', value: 'apocier@student.apc.edu.ph', href: 'mailto:apocier@student.apc.edu.ph', icon: 'mail' },

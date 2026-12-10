@@ -23,9 +23,9 @@ function About() {
             technology from the circuit board up to the cloud interface.
           </p>
           <p>
-            Whether diagnosing faulty electronics, repairing components on mobile devices, or configuring Linux servers, I thrive
-            on hands-on problem-solving. My personal <strong>Home Lab</strong> hosts self-managed services like local VPN tunnels,
-            network-attached storage, and custom game servers.
+            I&apos;m also good with hands-on hardware repair and diagnostics, working on iPhones and Android phones, laptops,
+            desktops, and gaming gadgets like PS5, Nintendo Switch, and Xbox controllers. My personal <strong>Home Lab</strong>{' '}
+            hosts self-managed services like local VPN tunnels, network-attached storage, and custom game servers.
           </p>
           <p>
             On the software front, I build streamlined user interfaces with modern web stack components and write full-stack
